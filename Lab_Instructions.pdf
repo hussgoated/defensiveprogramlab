@@ -1,0 +1,21 @@
+Week 3 Lab – SSDLC & DevSecOps Hands-On
+
+Duration: 2 hours
+
+Objective:
+- Map security tasks to SSDLC phases
+- Apply defensive coding
+- Run Bandit security scan
+- Simulate DevSecOps CI/CD pipeline
+
+Instructions:
+1. Open sample_project/app.py in VS Code.
+2. Identify vulnerabilities (plaintext passwords, missing validation).
+3. Apply defensive coding:
+   - Input validation
+   - Password hashing
+   - Safe error handling
+4. Run Bandit: pip install bandit; bandit -r sample_project/
+5. Push code to GitHub to trigger CI/CD workflow.
+6. Complete tables for SSDLC security tasks, DevSecOps automation, compliance mapping.
+7. Submit fixed app.py, Bandit outputs, CI/CD screenshot, and reflection.
